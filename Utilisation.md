@@ -86,10 +86,10 @@ public static int getYear(Date date);
          <tr>
            <td valign='top'><img src='attachments/warning.gif' width='16' height='16' align='absmiddle' alt='' border='0'></td>
            <td><p>
-A noter que :
-* le format US se présente sous la forme 'yyyy-MM-dd'
-* le format français se présente sous la forme 'dd/MM/yyyy'
-* le format du timestamp se présente sous la forme 'yyyy-MM-dd HH:mm:ss'
+A noter que :<br/>
+* le format US se présente sous la forme 'yyyy-MM-dd'<br/>
+* le format français se présente sous la forme 'dd/MM/yyyy'<br/>
+* le format du timestamp se présente sous la forme 'yyyy-MM-dd HH:mm:ss'<br/>
 </p></td>
           </tr>
 </table>
@@ -99,5 +99,5 @@ A noter que :
 
 ## System
 
-<u>Exemple</u>: ```WindowsExec``` exécution de commandes DOS dans windows
-<u>Exemple</u>: ```ClassUtil``` Récupération de la version d'un jar
+<u>Exemple</u>: ```WindowsExec``` exécution de commandes DOS dans windows<br/>
+<u>Exemple</u>: ```ClassUtil``` Récupération de la version d'un jar<br/>
