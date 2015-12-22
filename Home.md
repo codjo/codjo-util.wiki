@@ -19,7 +19,7 @@ Cette librairie contient des classes utilitaires autonomes.
 ## Utilisation avancée
 
 ## Notes
-<img src='attachments/warning.gif' width='16' height='16' align='absmiddle' alt='' border='0'>
+<img src='wiki/attachments/warning.gif' width='16' height='16' align='absmiddle' alt='' border='0'>
 {note:title=Attention}
 Cette librairie ne doit pas dépendre des autres librairies internes.
 De plus, toute dépendance vers des librairies externes sera soumise à validation.
