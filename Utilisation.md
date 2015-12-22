@@ -1,10 +1,10 @@
 ## Description
 
 Voici la liste des packages disponibles:
-* [[#file]] : utilitaires de gestion de fichiers
-* [[#string]] : utilitaires de gestion de chaîne de caractères
-* [[#date]] : utilitaires de gestion de dates
-* [[#system]] : utilitaires de gestion des interactions avec le system
+* [file](#file) : utilitaires de gestion de fichiers
+* [string](#string) : utilitaires de gestion de chaîne de caractères
+* [date](#date) : utilitaires de gestion de dates
+* [system](#system) : utilitaires de gestion des interactions avec le system
 
 <a name="file"></a>
 
