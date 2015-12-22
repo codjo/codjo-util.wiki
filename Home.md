@@ -4,7 +4,7 @@
 Ensemble de classes utilitaires.
 ##### Famille
 Librairie
-##### Caratéristique
+##### Caractéristique
 - ![](wiki/attachments/lightbulb.gif) aspect
 - ![](wiki/attachments/lightbulb.gif) security
 - ![](wiki/attachments/lightbulb.gif) workflow
