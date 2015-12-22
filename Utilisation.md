@@ -35,7 +35,8 @@ Permet de supprimer les occurences de ```aChar``` dans la chaîne de caractères
 
 Convertit un nom de colonne au format SQL en un nom de propriété au format Java
 
-```StringUtil.javaToSqlName("securityId")
+```java
+StringUtil.javaToSqlName("securityId")
 ```
 retourne ```"SECURITY_ID"```
 
@@ -44,7 +45,8 @@ retourne ```"SECURITY_ID"```
 
 Convertit un nom de propriété au format Java en un nom de colonne au format SQL
 
-```StringUtil.sqlToJavaName("COMPANY_LABEL")
+```java
+StringUtil.sqlToJavaName("COMPANY_LABEL")
 ```
 retourne "companyLabel"
 
