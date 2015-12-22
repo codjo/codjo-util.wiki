@@ -13,8 +13,8 @@ Cette librairie contient des classes utilitaires autonomes.
 
 ## Mise en place
 
-* [[Intégration|codjo-util - Intégration]] dans un projet
-* [[Utilisation|codjo-util - Utilisation]]
+* [[Intégration|Intégration]] dans un projet
+* [[Utilisation|Utilisation]]
 
 ## Utilisation avancée
 
