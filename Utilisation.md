@@ -6,13 +6,13 @@ Voici la liste des packages disponibles:
 * [[#date]] : utilitaires de gestion de dates
 * [[#system]] : utilitaires de gestion des interactions avec le system
 
-{anchor:file}
+<a name="file"></a>
 
 ## Fichier
 
 <u>Exemple</u>: lecture/écriture/copie de fichier
 
-{anchor:string}
+<a name="string"></a>
 
 ## Chaîne de caractères
 
@@ -50,8 +50,7 @@ StringUtil.sqlToJavaName("COMPANY_LABEL")
 ```
 retourne "companyLabel"
 
-
-{anchor:date}
+<a name="date"></a>
 
 ## Date
 
@@ -96,7 +95,7 @@ A noter que :
 </table>
 
 
-{anchor:system}
+<a name="system"></a>
 
 ## System
 
